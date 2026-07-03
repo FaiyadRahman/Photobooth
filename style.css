@@ -157,7 +157,7 @@ body {
 /* ---------- live video stage (persistent across screens) ---------- */
 .video-stage {
   display: flex;
-  gap: 8px;
+  gap: 0;
   margin-bottom: 20px;
 }
 
@@ -250,7 +250,7 @@ body {
 
 .thumbs {
   display: flex;
-  gap: 8px;
+  gap: 0;
   justify-content: center;
   margin-top: 16px;
   flex-wrap: wrap;

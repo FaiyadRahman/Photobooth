@@ -314,7 +314,7 @@ socket.on('pair', ({ shotIndex, A, B }) => {
 
 function stitchPair(leftDataUrl, rightDataUrl) {
   return Promise.all([loadImage(leftDataUrl), loadImage(rightDataUrl)]).then(([left, right]) => {
-    const w = 480, h = 360, gap = 6;
+    const w = 480, h = 360, gap = 0;
     const canvas = document.createElement('canvas');
     canvas.width = w * 2 + gap;
     canvas.height = h;
@@ -354,7 +354,7 @@ async function buildFinalStrip() {
   const pad = 24;
   const headerH = 90;
   const footerH = 50;
-  const gapBetweenShots = 14;
+  const gapBetweenShots = 0;
 
   const canvas = $('strip-canvas');
   canvas.width = shotW + pad * 2;
