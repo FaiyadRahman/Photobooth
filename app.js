@@ -232,7 +232,6 @@ function updateConnectionUI() {
 // ---------------------------------------------------------------------
 const nameInput = $('name-input');
 nameInput.addEventListener('input', () => {
-  $('your-name-preview').textContent = nameInput.value.trim() || 'You';
   socket.emit('setName', nameInput.value.trim());
   updateVideoLabels();
 });

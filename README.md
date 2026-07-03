@@ -1,10 +1,11 @@
-# Oroni & You — Synced Photobooth 💕
+# Faiyad ♥ Oroni — Synced Photobooth 💕
 
-A tiny web app: you open a link, Oroni opens the same link on her computer,
-and you see each other live (video only, no audio) side by side — like a
-little video call. Whoever clicks **Start** triggers a synced countdown on
-both screens at once. Both computers snap a photo at the same moment, and
-the app stitches everyone's shots into one photo strip you can download.
+I made this for Oroni: a tiny web app where I open a link, she opens the
+same link on her computer, and we see each other live (video only, no
+audio) side by side — like a little video call. Whoever clicks **Start**
+triggers a synced countdown on both screens at once. Both computers snap a
+photo at the same moment, and the app stitches our shots into one photo
+strip we can download.
 
 ## What's in here
 
@@ -107,9 +108,9 @@ don't support persistent Socket.io connections.
 - **Frame themes**: edit the `THEMES` object at the top of `app.js` (colors)
   — there are 4 presets (Pink Blossom, Lavender Dream, Golden Hour, Classic
   Mono) plus a checkbox for heart/sticker decorations.
-- **Default title/names**: names are typed in by each person live, so no
-  hardcoding needed — but you can change the placeholder text in
-  `index.html` (`#name-input`).
+- **Title**: hardcoded as "Faiyad ♥ Oroni" in `index.html` (both the `<title>`
+  tag and the `.brand` heading) — edit those directly if it ever needs to
+  change.
 - **Shot size / strip layout**: the shot dimensions and spacing are set near
   the top of `capture()` and `buildFinalStrip()` in `app.js`.
 - **Room links**: add `?room=something` to the URL if you ever want a second
