@@ -1,0 +1,16 @@
+{
+  "name": "oroni-photobooth",
+  "version": "1.0.0",
+  "description": "A synced two-computer photobooth for two people, wherever they are.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
